@@ -1,0 +1,730 @@
+/* ============================================= */
+/*  HAMBURGER BUTTON - hidden on desktop          */
+/* ============================================= */
+.hamburger {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    z-index: 10;
+}
+
+.hamburger span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 3px;
+    transition: all 0.3s ease;
+}
+
+/* Hamburger X animation when active */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 6px);
+}
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -6px);
+}
+
+
+/* ============================================= */
+/*  1400px — Large laptops                        */
+/* ============================================= */
+@media (max-width: 1400px) {
+
+    #navbar img {
+        margin-left: 30px;
+    }
+
+    #navbar ul {
+        margin-right: 30px;
+        font-size: 18px;
+    }
+
+    .container .left a {
+        margin: 10px 0px;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .container_offer {
+        width: 85%;
+    }
+
+    .container_menu {
+        width: 85%;
+    }
+
+    .gallary .item1 {
+        width: 75%;
+    }
+}
+
+
+/* ============================================= */
+/*  1024px — Tablets (landscape) / small laptops  */
+/* ============================================= */
+@media (max-width: 1024px) {
+
+    #navbar img {
+        margin-left: 20px;
+        width: 65px;
+    }
+
+    #navbar ul {
+        margin-right: 20px;
+        font-size: 16px;
+        gap: 0;
+    }
+
+    #navbar ul li a {
+        padding: 8px 12px;
+    }
+
+    #content h1 {
+        font-size: 32px;
+        padding: 0 20px;
+    }
+
+    #content p {
+        font-size: 16px;
+        padding: 0 20px;
+    }
+
+    .about h2 {
+        font-size: 32px;
+    }
+
+    .container {
+        width: 95%;
+    }
+
+    .container .left {
+        padding: 30px;
+        font-size: 16px;
+    }
+
+    .container .right img {
+        padding: 30px;
+    }
+
+    .container_offer {
+        width: 90%;
+        gap: 15px;
+    }
+
+    .offer_1 img, .offer_2 img, .offer_3 img {
+        width: 160px;
+    }
+
+    .offers h2 {
+        font-size: 32px;
+    }
+
+    .text_menu h2 {
+        font-size: 38px;
+    }
+
+    .container_menu {
+        width: 90%;
+    }
+
+    .breakfast {
+        width: 85%;
+        gap: 40px;
+        font-size: 24px;
+        padding: 40px 20px;
+    }
+
+    .breakfast .content p {
+        font-size: 20px;
+    }
+
+    .breakfast .content span {
+        font-size: 14px;
+    }
+
+    .gallary .item1 {
+        width: 80%;
+    }
+
+    .gallary .item1 img {
+        width: 200px;
+        height: 180px;
+    }
+
+    .text h2 {
+        font-size: 32px;
+    }
+
+    .form input {
+        width: 320px;
+    }
+
+    form textarea {
+        width: 320px;
+    }
+}
+
+
+/* ============================================= */
+/*  768px — Tablets (portrait)                    */
+/* ============================================= */
+@media (max-width: 768px) {
+
+    /* Show hamburger */
+    .hamburger {
+        display: flex;
+        margin-right: 20px;
+    }
+
+    /* Mobile nav menu */
+    #nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.95);
+        padding: 20px 0;
+        z-index: 100;
+    }
+
+    #nav-menu.active {
+        display: block;
+    }
+
+    #navbar {
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    #navbar ul {
+        flex-direction: column;
+        align-items: center;
+        margin-right: 0;
+        gap: 5px;
+        font-size: 18px;
+        width: 100%;
+    }
+
+    #navbar ul li a {
+        display: block;
+        padding: 12px 20px;
+        text-align: center;
+    }
+
+    #navbar img {
+        margin-left: 20px;
+        width: 60px;
+    }
+
+    /* Hero content */
+    #content h1 {
+        font-size: 28px;
+        padding: 0 15px;
+    }
+
+    #content p {
+        font-size: 15px;
+        padding: 0 15px;
+    }
+
+    #content a {
+        padding: 12px;
+        width: 140px;
+        font-size: 14px;
+    }
+
+    /* About section */
+    .about h2 {
+        font-size: 28px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+        width: 95%;
+    }
+
+    .container .left {
+        width: 100%;
+        padding: 20px 30px;
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .container .left a {
+        position: relative;
+        display: inline-block;
+        margin-top: 20px;
+    }
+
+    .container .right {
+        width: 80%;
+    }
+
+    .container .right img {
+        padding: 20px;
+    }
+
+    /* Offers section */
+    .offers h2 {
+        font-size: 28px;
+    }
+
+    .container_offer {
+        flex-direction: column;
+        align-items: center;
+        width: 95%;
+        gap: 30px;
+    }
+
+    .offer_1 img, .offer_2 img, .offer_3 img {
+        width: 180px;
+    }
+
+    /* Menu section */
+    .text_menu h2 {
+        font-size: 30px;
+    }
+
+    .text_menu {
+        margin: 30px 15px;
+    }
+
+    .container_menu {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .food_left .item span,
+    .food_right .item span {
+        margin-right: 10px;
+    }
+
+    #ex {
+        margin: 30px;
+    }
+
+    /* Breakfast / schedule section */
+    .breakfast {
+        flex-wrap: wrap;
+        width: 95%;
+        gap: 30px;
+        padding: 30px 15px;
+        font-size: 20px;
+    }
+
+    .breakfast .content {
+        width: 40%;
+    }
+
+    .breakfast .content p {
+        font-size: 18px;
+    }
+
+    .breakfast .content span {
+        font-size: 13px;
+    }
+
+    /* Gallery */
+    .text h2 {
+        font-size: 28px;
+        padding-top: 60px;
+    }
+
+    .gallary .item1 {
+        width: 90%;
+    }
+
+    .gallary .item1 img {
+        width: 180px;
+        height: 160px;
+        margin: 8px;
+    }
+
+    /* Contact */
+    .reg {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .links {
+        margin-bottom: 30px;
+    }
+
+    .form input {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    form textarea {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    /* Footer */
+    #footer {
+        margin-top: 50px;
+    }
+
+    #footer p {
+        font-size: 14px;
+    }
+}
+
+
+/* ============================================= */
+/*  576px — Mobile (landscape) / large phones     */
+/* ============================================= */
+@media (max-width: 576px) {
+
+    #content h1 {
+        font-size: 24px;
+    }
+
+    #content p {
+        font-size: 14px;
+    }
+
+    .about h2 {
+        font-size: 24px;
+    }
+
+    .container .right {
+        width: 100%;
+    }
+
+    .container .right img {
+        padding: 10px;
+    }
+
+    .container .left {
+        padding: 15px 20px;
+        font-size: 14px;
+    }
+
+    .offers h2 {
+        font-size: 24px;
+    }
+
+    .offer_1 img, .offer_2 img, .offer_3 img {
+        width: 150px;
+    }
+
+    .text_menu h2 {
+        font-size: 26px;
+    }
+
+    .container_menu .food_left .item,
+    .container_menu .food_right .item {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 5px;
+        padding: 10px 0;
+    }
+
+    .food_left .item img,
+    .food_right .item img {
+        width: 70px;
+    }
+
+    .food_left .item .details,
+    .food_right .item .details {
+        margin: 10px;
+        text-align: center;
+    }
+
+    .food_left .item span,
+    .food_right .item span {
+        margin-right: 0;
+    }
+
+    .breakfast {
+        gap: 20px;
+        padding: 25px 10px;
+        font-size: 18px;
+    }
+
+    .breakfast .content {
+        width: 45%;
+    }
+
+    .breakfast .content p {
+        font-size: 16px;
+    }
+
+    .breakfast .content span {
+        font-size: 12px;
+    }
+
+    .text h2 {
+        font-size: 24px;
+        padding-top: 40px;
+    }
+
+    .gallary .item1 {
+        width: 95%;
+        padding-bottom: 50px;
+    }
+
+    .gallary .item1 img {
+        width: 140px;
+        height: 130px;
+        margin: 5px;
+    }
+
+    .links h3 {
+        font-size: 20px;
+    }
+
+    .links p {
+        font-size: 16px;
+    }
+
+    #contact {
+        padding: 20px 10px;
+    }
+}
+
+
+/* ============================================= */
+/*  480px — Mobile (portrait) / small phones      */
+/* ============================================= */
+@media (max-width: 480px) {
+
+    #navbar img {
+        width: 50px;
+        margin-left: 15px;
+    }
+
+    .hamburger {
+        margin-right: 15px;
+    }
+
+    #navbar ul li a {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+    #content {
+        height: 80vh;
+    }
+
+    #content h1 {
+        font-size: 20px;
+        padding: 0 10px;
+    }
+
+    #content p {
+        font-size: 13px;
+        padding: 0 10px;
+        margin: 10px 0 20px;
+    }
+
+    #content a {
+        padding: 10px;
+        width: 130px;
+        font-size: 13px;
+    }
+
+    .about h2 {
+        font-size: 20px;
+    }
+
+    .about span {
+        font-size: 13px;
+    }
+
+    .container .left {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    .container .left a {
+        padding: 10px;
+        width: 130px;
+        font-size: 13px;
+    }
+
+    .container .right img {
+        padding: 5px;
+    }
+
+    .offers h2 {
+        font-size: 20px;
+    }
+
+    .offers span {
+        font-size: 13px;
+    }
+
+    .container_offer {
+        padding: 10px;
+    }
+
+    .offer_1 img, .offer_2 img, .offer_3 img {
+        width: 120px;
+    }
+
+    .offer_1 h3, .offer_2 h3, .offer_3 h3 {
+        font-size: 16px;
+    }
+
+    .offer_1 span, .offer_2 span, .offer_3 span {
+        font-size: 13px;
+    }
+
+    .text_menu {
+        margin: 20px 10px;
+    }
+
+    .text_menu h2 {
+        font-size: 22px;
+    }
+
+    .text_menu span {
+        font-size: 13px;
+    }
+
+    .food_left .item img,
+    .food_right .item img {
+        width: 60px;
+    }
+
+    .food_left .item .details h3,
+    .food_right .item .details h3 {
+        font-size: 14px;
+    }
+
+    .food_left .item .details p,
+    .food_right .item .details p {
+        font-size: 12px;
+    }
+
+    .explor {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    #ex {
+        margin: 20px;
+    }
+
+    .breakfast {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 10px;
+    }
+
+    .breakfast .content {
+        width: 100%;
+    }
+
+    .breakfast .content p {
+        font-size: 15px;
+    }
+
+    .breakfast .content span {
+        font-size: 12px;
+    }
+
+    .text h2 {
+        font-size: 20px;
+        padding-top: 30px;
+    }
+
+    .gallary .item1 {
+        width: 100%;
+        margin: 30px auto;
+        padding-bottom: 30px;
+    }
+
+    .gallary .item1 img {
+        width: 45%;
+        height: auto;
+        margin: 4px;
+    }
+
+    .links h3 {
+        font-size: 18px;
+        margin: 10px;
+    }
+
+    .links p {
+        font-size: 14px;
+        margin: 8px;
+    }
+
+    .social-icons {
+        gap: 15px;
+    }
+
+    .social-icons a svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .form {
+        padding: 25px 15px;
+        margin-top: 20px;
+        border-radius: 16px;
+    }
+
+    .form h3 {
+        font-size: 20px;
+    }
+
+    .form-subtitle {
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+
+    .input-group {
+        width: 100%;
+        margin: 14px auto;
+    }
+
+    .input-group input,
+    .input-group textarea {
+        padding: 14px 14px 14px 40px;
+        font-size: 14px;
+    }
+
+    .input-group label {
+        font-size: 14px;
+        left: 40px;
+        top: 14px;
+    }
+
+    .input-icon {
+        left: 12px;
+        top: 15px;
+        width: 16px;
+        height: 16px;
+    }
+
+    .form button {
+        width: 100%;
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    #footer {
+        margin-top: 30px;
+    }
+
+    #footer p {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
